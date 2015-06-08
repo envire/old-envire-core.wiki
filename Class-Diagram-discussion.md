@@ -2,9 +2,9 @@
 
 * Old ICP and RANSAC will be eliminated from envire1
 
-* In general eliminate envire unneeded classes. like Layers, Pointclouds, Segments, LaserScans
+* In general eliminate envire unneeded classes. like Layers, Pointclouds, Segments, LaserScans (important for envire maps)
 
-* Substitution of other class. Like Grid::list class by std::list class
+* Substitution of other class. Like Grid::list class by std::list class (important for envire maps)
 
 * Use class_loader to load a plugin instance of envire::Entity, envire::Operator and envire::CollisionInterface
 
