@@ -1,1 +1,1 @@
-* contain own implementation of BresenhamLine algorithm, for parsing the cells => replace by the pcl pcl::LineIterator ?
+* contain own implementation of BresenhamLine algorithm (used in GridBase), for parsing the cells => replace by the pcl pcl::LineIterator ?
